@@ -1,0 +1,13 @@
+[Unit]
+Description=Bot Express Service
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/Bot_Express
+ExecStart=/bin/bash /root/Bot_Express/run_bot.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target 
